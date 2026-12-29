@@ -1,6 +1,12 @@
 # AdbTile
 
-A Quick Settings tile for wireless ADB on Xiaomi phones hosting a personal hotspot. The UI is in Simplified Chinese. The framework integration targets Xiaomi 15 Pro, HyperOS 4 and Android 17. Other ROMs may use different internal APIs.
+A Quick Settings tile for wireless ADB on Xiaomi phones hosting a personal hotspot. The UI is in Simplified Chinese.
+
+## Test environment
+
+**Xiaomi 15 Pro · HyperOS 4 (Android 17)**
+
+Wireless ADB over TLS was tested on the phone's own hotspot with USB disconnected. Remembered hotspot consent and fixed port 5555 still need on-device verification.
 
 ## Set up
 
@@ -37,6 +43,12 @@ Run `./build.ps1` to execute consent tests, compile, sign and verify `AdbTile.ap
 
 <details>
 <summary>简体中文使用说明</summary>
+
+## 测试环境
+
+**小米 15 Pro · 澎湃 OS 4（HyperOS 4，Android 17）**
+
+已实测手机自开热点、拔掉 USB 后通过 TLS 连接无线 ADB。记住热点授权和固定 5555 端口模式仍待实机验证。
 
 ## 小米热点无线调试
 
