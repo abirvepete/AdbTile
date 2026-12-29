@@ -1,0 +1,18 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="cn.abirve.adbtile" android:versionCode="4" android:versionName="2.2">
+ <uses-sdk android:minSdkVersion="34" android:targetSdkVersion="34"/>
+ <uses-permission android:name="android.permission.INTERNET"/>
+ <application android:label="无线 ADB" android:icon="@drawable/app" android:allowBackup="false" android:theme="@android:style/Theme.DeviceDefault.DayNight">
+  <meta-data android:name="xposedmodule" android:value="true"/>
+  <meta-data android:name="xposeddescription" android:value="在小米热点上使用系统无线配对，或通过 KernelSU 切换 TCP 5555"/>
+  <meta-data android:name="xposedminversion" android:value="93"/>
+  <meta-data android:name="xposedscope" android:resource="@array/scope"/>
+  <activity android:name=".Main" android:exported="true">
+   <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/><category android:name="de.robv.android.xposed.category.MODULE_SETTINGS"/></intent-filter>
+   <intent-filter><action android:name="android.service.quicksettings.action.QS_TILE_PREFERENCES"/><category android:name="android.intent.category.DEFAULT"/></intent-filter>
+  </activity>
+  <service android:name=".AdbTile" android:icon="@drawable/wireless" android:exported="true" android:permission="android.permission.BIND_QUICK_SETTINGS_TILE">
+   <intent-filter><action android:name="android.service.quicksettings.action.QS_TILE"/></intent-filter>
+   <meta-data android:name="android.service.quicksettings.TOGGLEABLE_TILE" android:value="true"/>
+  </service>
+ </application>
+</manifest>

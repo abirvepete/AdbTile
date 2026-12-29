@@ -1,0 +1,10 @@
+/out/
+/sdk/
+*.apk
+*.idsig
+*.zip
+*.jks
+*.dpapi
+*.keystore
+*.class
+local.properties
